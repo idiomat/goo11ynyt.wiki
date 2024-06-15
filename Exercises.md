@@ -80,11 +80,3 @@ Time to instrument with `runtime/pprof`! Your task is to instrument a `main.go` 
 1. Instrument `main.go` to support at least two profiles, `block` and `mutex`.
 2. Use `go tool pprof` to explore the generated profiles and identify the most resource-intensive aspects of the program.
 3. Discuss the difference in the profiles for the semaphore-based scanner vs the fan-out/fan-in scanner with teammates in breakout room.
-
-## Benchmarking vs Profiling
-
-1. Benchmark first, profile later: Start with benchmarking to identify which parts of your code need optimization. Then, use profiling to understand why these parts are slow.
-2. Use benchmarks to validate optimizations: After profiling and optimizing your code, use benchmarks to validate that your changes have improved performance.
-3. Analyze benchmark variability: If you notice significant variability in benchmark results, use profiling to understand the underlying causes.
-4. Profile during benchmark runs: For deeper insights, profile your application while running benchmarks to capture detailed performance data.
-5. Automate both: Automate running benchmarks and capturing profiles regularly to continuously monitor and improve performance. Maybe as test flags in your CI environment.
