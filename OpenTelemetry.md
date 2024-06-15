@@ -442,4 +442,4 @@ $ go run otel/*.go -book=data/pg2680.txt
 2024/06/14 16:19:00 Done
 ```
 
-[[https://github.com/idiomat/goo11ynyt.wiki.git/blob/main/images/trace.png|alt=Trace]]
+![Trace](images/trace.png)
